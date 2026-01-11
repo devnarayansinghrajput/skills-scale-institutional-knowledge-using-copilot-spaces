@@ -1,0 +1,20 @@
+name: ""
+problem_statement: |-
+  
+objective: ""
+success_metrics:
+  - ""
+primary_stakeholders:
+  - ""
+timeline:
+  - milestone: ""
+    target_date: ""
+risks:
+  - id: ""
+    description: ""
+    impact: "Low|Medium|High"
+    mitigation: ""
+resource_needs:
+  - role: ""
+    effort_estimate: ""
+notes: ""

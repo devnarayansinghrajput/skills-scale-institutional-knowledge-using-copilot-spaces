@@ -1,0 +1,2 @@
+id,description,impact,likelihood,owner,mitigation,status
+R1,"Dependency on payments vendor during integration",High,Medium,"Payments Team","Define fallback provider and test plan",Open
